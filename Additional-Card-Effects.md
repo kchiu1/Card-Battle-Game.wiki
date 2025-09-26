@@ -13,8 +13,9 @@ Sample Additional Affects:
 (E) Heal I | heal 5% hp  
 (E) Heal II | heal 10% hp  
 
-There will also be boss additional affects that will be used by bosses and can be subsequently be acquired by the bosses. They will be unlimited so there will not be numbered versions.
+There will also be boss additional affects that will be used by bosses and can be subsequently be acquired by the bosses. They will be unlimited so there will not be numbered versions. These can only be obtained once or possibly through endgame progression.
 
 Sample Boss Additional Card Effects:  
-(A) Inferno | deal 10% extra damage for each burn
+(A) Inferno | deal 10% extra damage for each burn  
 (D) Sanctuary | damage is reduced by 5 on loss  
+(U) Hyperboost | doubles buffs applied by card
