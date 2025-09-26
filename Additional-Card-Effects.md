@@ -14,4 +14,4 @@ Sample Additional Affects:
 There will also be boss additional affects that will be used by bosses and can be subsequently be acquired by the bosses. They will be unlimited so there will not be numbered versions.
 
 Sample Boss Additional Card Effects:
-Inferno | deal 10% extra damage for each burn
+(A) Inferno | deal 10% extra damage for each burn
