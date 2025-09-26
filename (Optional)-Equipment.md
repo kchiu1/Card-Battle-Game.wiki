@@ -9,6 +9,6 @@ Sample Shop Equipment
 (T) Leather Chestplate | +4 hp, +4 defense  
 
 Sample Boss equipment  
-(T) Knight Commander's Mail | +10 hp, +10 defense | Defense cards gain +2 to rolls
-(H) Witch's Hat | +2 hp, +2 defense | MAGIC cards inflict -1 defense on use 
+(T) Knight Commander's Mail | +10 hp, +10 defense | Defense cards gain +2 to rolls  
+(H) Witch's Hat | +2 hp, +2 defense | MAGIC cards inflict -1 defense on use  
 (T) Death Knight's Armor | -5 defense | Defense cards 0.5x | Attack cards 1.5x 
