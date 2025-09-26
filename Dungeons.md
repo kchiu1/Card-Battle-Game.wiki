@@ -4,9 +4,10 @@ On the world map, players are able to access dungeons. Dungeons can be found thr
 ## Sample Dungeon - Deep Sea Labyrinth
 [8 Waves | Possible Enemies: Fishman, Sea Serpent, Piranha]  
 [Boss: Merfolk Captain]  
-The deep sea labyrinth can be given to the player through a fisherman's quest.
+The deep sea labyrinth can be given to the player through a fisherman's quest.  
+Unlocks Atlantis
 
-### Unlocks: Atlantis city hub
+### City: Atlantis 
 Scenario: Player is captured after defeating merfolk captain and taken to Atlantis. After explaining their situation they are free to wander the city and access shops and quests.
 
 ### HIDDEN SCENARIO: SUPERBOSS Jormungandr 
