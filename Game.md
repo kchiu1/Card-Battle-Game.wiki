@@ -1,4 +1,4 @@
-The game is essentially a traditional RPGs
+The game takes inspiration from traditional RPGs
 
 Health: 10 +
 EP: * * (each * = 1 point)
