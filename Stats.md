@@ -1,6 +1,6 @@
 Stats are subject to change, these are simply placeholders 
 
-## HP
+## HP: Hit Points
 amount of damage you take before you can die.
 
 ## ATK: Attack
