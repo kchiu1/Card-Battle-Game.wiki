@@ -66,3 +66,6 @@ Passive:
 Base Deck:  
 [World Destroyer: 50 atk | Pierces 10 defense | inflict def down II | inflict poison IV | heal 10% hp] x 9  
 Description: Fated to destroy the world, the world serpent sleeps deep under the ocean to be awakened during Ragnorak
+
+# Class Skill Inheritance
+Similarly to cards, Class Skills can be inherited by other classes. The player gains skill points on level up as well as stats. They are able to use a certain number of skill points to buy class skilled of mastered classes (Mastered classes are unlocked after clearing 5 dungeons with the class). You can mix and match skills from multiple classes.
