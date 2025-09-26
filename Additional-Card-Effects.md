@@ -5,8 +5,8 @@ Right now the idea is that we have 1 effect on each deck slot, changing cards wo
 (A) can only be applied onto attack cards  
 (E) can be applied to any card
 
-Sample Additional Affects:
-(A) Status Effect I | apply 1 Status Effect (e.g. burn, stun, etc)
+Sample Additional Affects:  
+(A) Status Effect I | apply 1 Status Effect (e.g. burn, stun, etc)  
 (A) Attack Boost I | +1 attack  
 (E) Heal I | heal 5% hp  
 (E) Heal II | heal 10% hp  
