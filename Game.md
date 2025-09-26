@@ -4,15 +4,15 @@ Health: 10 +
 EP: * * (each * = 1 point)
 
 Atttack/Defense/Utility
-## Attack:
+# Attack:
 - Offensive cards, deal damage
 - On clash with Attack, higher roll goes through
 - On clash with Defense, subtract Defense from Attack
 - On clash with Utility, Attack goes first
-## Defense: 
+# Defense: 
 - Defensive cards, block or recover damage
 - On clash with Defense, higher Defense activates effect
 - On clash with Utility, Defense goes first
-## Utility:
+# Utility:
 - Buff/Debuff Cards ie. +attack, -defense, cleanse
 - On clash with Utility, both go through
