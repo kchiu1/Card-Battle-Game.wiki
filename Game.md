@@ -13,6 +13,7 @@ Atttack/Defense/Utility
 - Defensive cards, block or recover damage
 - On clash with Defense, higher Defense activates effect
 - On clash with Utility, Defense goes first
+- Shield has a taunt
 ### Utility:
 - Buff/Debuff Cards ie. +attack, -defense, cleanse
 - On clash with Utility, both go through
