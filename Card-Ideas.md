@@ -1,4 +1,6 @@
 Hammer - on clash or attack, the clash to the right gets added damage  
+warhammer - do +2 attack if the clash is against a shield  
+blacksmithing hammer - on successful clash, the card to the right gets +2 attack
 small dagger - small base damage, damage scales depending on how many small daggers are in deck  
 spiked shield - slightly lower base defense than base shield. on clash only, return 1 damage on successful block  
 shield shock - if the clash is against a utility, disable utility  
@@ -13,4 +15,4 @@ potion of weakness (util) - before clash, this lane and the one to the right get
 boomerang - your attack card furthest to the right get +3 attack on clash  
 mace - nothing special, just has mace/hammer tag  
 buckler (shield) - low defense, if there is no clash here, do 2 damage  
-flail - 1/2 chance to hit here or to the right, 1/2 chance to do nothing
+flail - 2/3 chance to hit here or to the right, 1/3 chance to do nothing  
