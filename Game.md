@@ -25,3 +25,7 @@ Atttack/Defense/Utility
 - Upon ultimate winning the clash, a cut in will play.
 - Ultimate attacks are usually stronger than 3 individual cards and have stronger effects.
 - Set bonuses will inject all 3 ultimate cards into the player's deck at battle start.
+
+### How the game works.
+- The board is composed of 3 cards on the player and enemy side. The enemy will place 3 cards before the player's turn. The player will respond to those cards. 
+- Every turn, the player will draw 2 cards and initially start with 5. 
