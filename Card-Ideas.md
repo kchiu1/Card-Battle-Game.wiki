@@ -10,4 +10,5 @@ broken hilt - low damage, after X clashes, this card is destroyed
 (rare) blighted sword - high damage, can only be found randomly after broken hilt is destroyed  
 evil fucking sword - low damage, this gets +X attack every successful clash (wins in their clash)  
 spear - lower stats than normal, gets +2 attack if clash is against a sword  
-pot of need (util) - after clash draw one extra card
+pot of need (util) - after clash draw one extra card  
+potion of weakness (util) - before clash, this lane and the one to the right get -X damage
