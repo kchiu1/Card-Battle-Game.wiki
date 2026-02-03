@@ -16,6 +16,6 @@ Sample Boss equipment
 Set Bonuses  
 Boss equipment will have set bonuses if you equip all 3 of their set.  
 
-Example Set Bonus/Ultimate
+Example Set Bonus/Ultimate  
 (Set Bonus) Death Knight's Requiem | + Death Knight cards 1.5x | Adds I. Execution card to deck | Adds II. Execution card to deck | Adds III. Execution card to deck  
 (Ultimate) Execution | 20-30 dmg | +20 attack before attack | Doubles buffs on character
