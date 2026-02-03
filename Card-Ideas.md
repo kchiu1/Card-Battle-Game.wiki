@@ -1,23 +1,13 @@
 card ideas
 
-Hammer - on clash or attack, the clash to the right gets added damage
-
-small dagger - small base damage, damage scales depending on how many small daggers are in deck
-
-spiked shield - slightly lower base defense than base shield. on clash only, return 1 damage on successful block
-
-shield shock - if the clash is against a utility, disable utility
-
-(rare) dancing rapier - if the clash is not a shield, this card moves to the right after clash finishes
-
-curved sword - this card only attacks to the right
-
-broken hilt - low damage, after X clashes, this card is destroyed
-
-(rare) blighted sword - high damage, can only be found randomly after broken hilt is destroyed
-
-evil fucking sword - low damage, this gets +X attack every successful clash (wins in their clash)
-
-spear - lower stats than normal, gets +2 attack if clash is against a sword
-
+Hammer - on clash or attack, the clash to the right gets added damage  
+small dagger - small base damage, damage scales depending on how many small daggers are in deck  
+spiked shield - slightly lower base defense than base shield. on clash only, return 1 damage on successful block  
+shield shock - if the clash is against a utility, disable utility  
+(rare) dancing rapier - if the clash is not a shield, this card moves to the right after clash finishes  
+curved sword - this card only attacks to the right  
+broken hilt - low damage, after X clashes, this card is destroyed  
+(rare) blighted sword - high damage, can only be found randomly after broken hilt is destroyed  
+evil fucking sword - low damage, this gets +X attack every successful clash (wins in their clash)  
+spear - lower stats than normal, gets +2 attack if clash is against a sword  
 pot of need (util) - after clash draw one extra card
