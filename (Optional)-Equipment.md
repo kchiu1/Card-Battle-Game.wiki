@@ -12,3 +12,8 @@ Sample Boss equipment
 (T) Knight Commander's Mail | +10 hp, +10 defense | Defense cards gain +2 to rolls  
 (H) Witch's Hat | +2 hp, +2 defense | MAGIC cards inflict -1 defense on use  
 (T) Death Knight's Armor | -5 defense | Defense cards 0.5x | Attack cards 1.5x 
+
+Set Bonuses  
+Boss equipment will have set bonuses if you equip all 3 of their set. 
+(Set Bonus) Death Knight's Requiem | + Death Knight cards 1.5x | Adds I. Execution card to deck | Adds II. Execution card to deck | Adds III. Execution card to deck  
+(Ultimate) Execution | 20-30 dmg 
