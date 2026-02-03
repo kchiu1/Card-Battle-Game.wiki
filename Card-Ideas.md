@@ -13,3 +13,4 @@ potion of weakness (util) - before clash, this lane and the one to the right get
 boomerang - your attack card furthest to the right get +3 attack on clash  
 mace - nothing special, just has mace/hammer tag  
 buckler (shield) - low defense, if there is no clash here, do 2 damage  
+flail - 1/2 chance to hit here or to the right, 1/2 chance to do nothing
