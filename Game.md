@@ -18,3 +18,10 @@ Atttack/Defense/Utility
 - Buff/Debuff Cards ie. +attack, -defense, cleanse
 - On clash with Utility, both go through
 - Utility can attack into a shield to avoid redirecting your attacks into a shield.
+
+### Ultimate Attack:
+- Enemies (or player's with boss set bonuses) will have access to 3 seperate cards. Upon using all 3 at once, an ultimate attack will trigger.
+- The player/enemy's sum of 3 cards will be compared vs the ultimate's damage number. 
+- Upon ultimate winning the clash, a cut in will play.
+- Ultimate attacks are usually stronger than 3 individual cards and have stronger effects.
+- Set bonuses will inject all 3 ultimate cards into the player's deck at battle start.
