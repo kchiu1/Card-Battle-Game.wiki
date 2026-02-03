@@ -1,5 +1,3 @@
-card ideas
-
 Hammer - on clash or attack, the clash to the right gets added damage  
 small dagger - small base damage, damage scales depending on how many small daggers are in deck  
 spiked shield - slightly lower base defense than base shield. on clash only, return 1 damage on successful block  
@@ -11,4 +9,7 @@ broken hilt - low damage, after X clashes, this card is destroyed
 evil fucking sword - low damage, this gets +X attack every successful clash (wins in their clash)  
 spear - lower stats than normal, gets +2 attack if clash is against a sword  
 pot of need (util) - after clash draw one extra card  
-potion of weakness (util) - before clash, this lane and the one to the right get -X damage
+potion of weakness (util) - before clash, this lane and the one to the right get -X damage  
+boomerang - your attack card furthest to the right get +3 attack on clash  
+mace - nothing special, just has mace/hammer tag  
+buckler (shield) - low defense, if there is no clash here, do 2 damage  
